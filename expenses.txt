@@ -1,0 +1,4 @@
+Holiday|1500.00|Travel
+Netflix|9.99|Subscription
+Paddy Power|15.00|Gambling
+meal deal|3.50|food
